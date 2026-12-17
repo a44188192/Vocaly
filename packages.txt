@@ -1,0 +1,5 @@
+ffmpeg
+libfribidi0
+libraqm0
+fonts-noto-core
+fonts-noto-cjk
